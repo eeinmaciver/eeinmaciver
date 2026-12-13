@@ -1,5 +1,4 @@
-# Ian MacIver
-# Junior Software Developer
+# Ian MacIver - Junior Software Developer
 ## Hi there 👋
 I'm a Northcoders student currently studying Software Development. So far I have covered Python, SQL, JavaScript/TypeScript, TDD and APIs. My GitHub has a collection of sprints as well as projects I am currently working on.
 
