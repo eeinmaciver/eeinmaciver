@@ -2,7 +2,7 @@
 I'm a Northcoders student currently studying Software Development. So far I have covered Python, SQL, JavaScript/TypeScript, TDD and APIs. My GitHub has a collection of sprints as well as projects I am currently working on.
 
 ## Stack
-[![My Skills](https://skillicons.dev/icons?i=py,js,ts,vitest,html,css,react,p5js,processing,vscode,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,js,ts,vitest,fastapi,html,css,react,p5js,processing,vscode,git,github)](https://skillicons.dev)
 
 ## Software
 [![My Skills](https://skillicons.dev/icons?i=ai,ae,ps,pr,ableton)](https://skillicons.dev)
