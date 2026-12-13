@@ -1,7 +1,10 @@
 ## Hi there 👋
 I'm a Northcoders student currently studying Software Development. So far I have covered Python, SQL, JavaScript/TypeScript, TDD and APIs. My GitHub has a collection of sprints as well as projects I am currently working on.
+
 <br>
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+<br>
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,py,html,css,react,vscode)](https://skillicons.dev)
 <!--
 **eeinmaciver/eeinmaciver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
